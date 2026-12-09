@@ -1,0 +1,9 @@
+.git
+.github
+.gitlab-ci.yml
+tests
+__pycache__
+*.pyc
+.pytest_cache
+.venv
+*.md
